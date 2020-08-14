@@ -17,9 +17,7 @@ https://blog.naver.com/rhrkdfus/221405053557
 
 1. curl http://www.linux-projects.org/listing/uv4l_repo/lpkey.asc | sudo apt-key add -
 2. sudo nano /etc/apt/sources.list 에서 버전에 맞춰 아래에 deb http://www.linux-projects.org/listing/uv4l_repo/raspbian/stretch stretch main 
-3. sudo apt-get update
-
-uv4l install<br>
+3. sudo apt-get update<br>
 4.  sudo apt-get install uv4l uv4l-raspicam<br>
 5. sudo apt-get install uv4l-raspicam-extras (부팅 패키지 설치)<br>
 6. sudo apt-get install uv4l-server uv4l-uvc uv4l-xscreen uv4l-mjpegstream uv4l-dummy uv4l-raspidisp (스트리밍 서버를 위한 패키지 설치)<br>
